@@ -1,0 +1,5 @@
+1.Designing a multi-agent architecture using LangGraph was challenging because I had to implement a Supervisor Agent that correctly routes user queries between the Vectorstore Agent and Wikipedia Agent.
+
+2.Processing multiple research PDFs, optimizing text chunking, generating embeddings using Ollama, and retrieving relevant information through ChromaDB required careful handling to improve retrieval accuracy.
+
+3.Integrating different components like LangChain, Groq LLM, ChromaDB, and the Wikipedia API while managing agent communication, external API failures, and context-based response generation was technically challenging.

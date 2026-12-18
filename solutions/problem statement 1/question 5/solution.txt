@@ -1,0 +1,4 @@
+I designed and developed a custom Hospital Management Database using SQL. It includes relational tables for hospitals, departments, and doctors, with properly defined primary keys, foreign keys, and relationships. The database is structured to efficiently manage hospital information and department-wise doctor records.
+
+link :- 
+https://github.com/Dharmendrapatidar09/hospital-database/blob/main/schema.sql

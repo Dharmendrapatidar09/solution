@@ -1,0 +1,4 @@
+Rating: B – Can code under supervision.
+I have a good foundational understanding of LLMs, Deep Learning, Artificial Intelligence, and Machine Learning.
+I can implement basic concepts and build projects using Python and relevant libraries. 
+I am continuously improving my practical skills and can work independently on basic tasks while seeking guidance for complex implementations.

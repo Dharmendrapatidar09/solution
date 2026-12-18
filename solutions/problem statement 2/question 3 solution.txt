@@ -1,0 +1,22 @@
+What is a Vector Database?
+A vector database is a specialized database used to store, manage, and search high-dimensional numerical representations of data called embeddings.
+Embeddings are generated using embedding models that convert text, images, or other data into numerical vectors.
+Unlike traditional databases, which primarily search using exact values or keywords, vector databases can perform similarity searches to find semantically related information.
+
+question :- What are the best ways to improve machine learning skills?
+
+A vector database can retrieve documents containing information such as:
+- Machine learning learning roadmap.
+- Important ML algorithms.
+- Practical machine learning projects.
+Even if the exact words don't match, it can identify similar meaning.
+
+Hypothetical Problem: PDF-Based AI Chatbot
+Suppose I need to develop a chatbot that allows users to upload PDF documents and ask questions about their content.
+
+For example:
+- Upload machine learning notes.
+- Ask questions about regression algorithms.
+- Retrieve relevant information from uploaded PDFs.
+- Generate answers using an LLM.
+For this problem, I would choose ChromaDB as my vector database.
